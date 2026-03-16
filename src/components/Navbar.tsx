@@ -34,7 +34,7 @@ const Navbar = () => {
           </div>
           <div>
             <span className="text-xl font-extrabold font-display text-uni-blue block leading-none">
-              Copy Ar
+              CopyAr
             </span>
             <span className="text-[10px] font-bold text-action-blue uppercase tracking-widest">
               Paternal
