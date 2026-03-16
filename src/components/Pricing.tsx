@@ -15,7 +15,7 @@ const categories = [
     title: "Apuntes y Trabajos",
     featured: false,
     items: [
-      { name: "Apuntes CVC y Económicas" },
+      { name: "Apuntes CBC y Económicas" },
       { name: "Anillado" },
     ],
   },
