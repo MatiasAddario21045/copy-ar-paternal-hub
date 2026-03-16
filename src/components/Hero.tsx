@@ -12,7 +12,7 @@ const Hero = () => (
     <div className="container mx-auto grid lg:grid-cols-12 gap-12 items-center">
       <div className="lg:col-span-7">
         <span className="inline-block px-3 py-1 rounded-full bg-highlight-blue text-uni-blue text-xs font-bold uppercase tracking-wider mb-4">
-          📍 Paternal · Enfrente de la facu
+          📍 Agronomia · Enfrente de la facu
         </span>
 
         <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold font-display text-text-primary leading-[1.1] mb-6 text-balance">
