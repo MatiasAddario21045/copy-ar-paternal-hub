@@ -31,7 +31,7 @@ const Contact = () => {
             {[
               { icon: MapPin, text: "Av. San Martín 4482, Paternal, CABA" },
               { icon: Phone, text: "+54 11 6398-8775", href: "tel:+5491163988775" },
-              { icon: Clock, text: "Lunes a Viernes · 8:00 – 20:00hs" },
+              { icon: Clock, text: "Lun a Vie · 7:00 – 21:00hs | Sáb · 9:00 – 13:00hs" },
               { icon: Mail, text: "copyar2018@gmail.com", href: "mailto:copyar2018@gmail.com" },
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-4 group">
@@ -101,7 +101,7 @@ const Contact = () => {
                   <option value="">Seleccioná</option>
                   <option>Fotocopias / Impresiones</option>
                   <option>Apuntes de materia</option>
-                  <option>Encuadernado</option>
+                  <option>Anillado</option>
                   <option>Otro</option>
                 </select>
               </div>

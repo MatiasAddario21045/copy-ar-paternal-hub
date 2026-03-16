@@ -1,10 +1,10 @@
-import { Zap, DollarSign, MapPin, Clock } from "lucide-react";
+import { Package, MapPin, Clock, Award } from "lucide-react";
 
 const features = [
-  { icon: Zap, title: "Entrega express", desc: "Tus copias listas en minutos." },
-  { icon: DollarSign, title: "Precios económicos", desc: "Pensados para el bolsillo estudiantil." },
-  { icon: MapPin, title: "Ubicación estratégica", desc: "A metros de la facultad sobre Av. San Martín." },
-  { icon: Clock, title: "Horario conveniente", desc: "Lunes a viernes de 8 a 20hs." },
+  { icon: Award, title: "26 años de experiencia", desc: "Más de dos décadas acompañando a estudiantes universitarios." },
+  { icon: Package, title: "Trabajos por encargo", desc: "Hacemos tus copias y anillados a pedido, como los necesités." },
+  { icon: MapPin, title: "Ubicación estratégica", desc: "Enfrente de la facultad sobre Av. San Martín." },
+  { icon: Clock, title: "Horario extendido", desc: "Lunes a viernes de 7 a 21hs, sábados de 9 a 13hs." },
 ];
 
 const WhyCopyAr = () => (
@@ -15,7 +15,7 @@ const WhyCopyAr = () => (
           ¿Por qué Copy Ar?
         </span>
         <h2 className="text-3xl sm:text-4xl font-extrabold font-display mb-10">
-          Más de 10 años sirviendo a estudiantes de Paternal
+          26 años de experiencia acompañando a estudiantes de la zona
         </h2>
         <div className="space-y-6">
           {features.map((f, i) => (

@@ -2,11 +2,15 @@ import { Printer, BookOpen, Paperclip, ShoppingCart, Coffee, Store } from "lucid
 
 const services = [
   { icon: Printer, title: "Fotocopias B/N", desc: "Impresión rápida en blanco y negro, ideal para apuntes y parciales." },
-  { icon: BookOpen, title: "Apuntes Listos", desc: "Materias completas ya compiladas y listas para llevar." },
-  { icon: Paperclip, title: "Encuadernado", desc: "Anillado, espiral y tapa dura para tus trabajos finales." },
+  { icon: BookOpen, title: "Apuntes CVC y Económicas", desc: "Materias completas ya compiladas y listas para llevar." },
+  { icon: Paperclip, title: "Anillado", desc: "Anillado profesional para tus trabajos y apuntes." },
   { icon: ShoppingCart, title: "Artículos de Librería", desc: "Lapiceras, resaltadores, carpetas y más para la facu." },
   { icon: Store, title: "Kiosco", desc: "Golosinas, bebidas, snacks y todo lo que necesitás al paso." },
-  { icon: Coffee, title: "Empanadas", desc: "Empanadas de JyQ, pollo y carne. Ideales para comer entre clases." },
+  { icon: Coffee, title: "Cafetería", desc: "Cortado, capuchino, café y café con leche para arrancar el día." },
+];
+
+const empanadas = [
+  "JyQ", "Pollo", "Carne", "Queso y cebolla", "Calabaza y queso", "Roquefort y jamón"
 ];
 
 const Services = () => (
@@ -38,13 +42,26 @@ const Services = () => (
       ))}
     </div>
 
+    {/* Empanadas */}
+    <div className="container mx-auto mt-10">
+      <div className="bg-card border border-border border-l-4 border-l-alert-yellow rounded-lg p-6 shadow-card">
+        <div className="flex items-center gap-3 mb-4">
+          <div className="w-12 h-12 rounded-md bg-alert-yellow/20 flex items-center justify-center">
+            <span className="text-2xl">🥟</span>
+          </div>
+          <h3 className="text-lg font-bold font-display text-text-primary">Empanadas</h3>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          {empanadas.map((e, i) => (
+            <span key={i} className="px-3 py-1 rounded-full bg-highlight-blue text-uni-blue text-sm font-medium">
+              {e}
+            </span>
+          ))}
+        </div>
+      </div>
+    </div>
+
     <div className="container mx-auto mt-12 flex flex-wrap justify-center gap-4">
-      <a
-        href="#precios"
-        className="px-6 py-3 rounded-md bg-uni-blue text-primary-foreground font-semibold hover:bg-hover-blue transition-colors duration-200"
-      >
-        Ver precios
-      </a>
       <a
         href="https://wa.me/5491163988775?text=Hola%20Copy%20Ar!%20Quiero%20consultar%20sobre..."
         target="_blank"
