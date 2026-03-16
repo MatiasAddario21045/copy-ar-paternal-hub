@@ -37,7 +37,7 @@ const Navbar = () => {
               CopyAr
             </span>
             <span className="text-[10px] font-bold text-action-blue uppercase tracking-widest">
-              Paternal
+              Agronomia
             </span>
           </div>
         </a>
