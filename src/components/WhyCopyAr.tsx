@@ -12,7 +12,7 @@ const WhyCopyAr = () => (
     <div className="container mx-auto grid lg:grid-cols-2 gap-16 items-center">
       <div>
         <span className="inline-block px-3 py-1 rounded-full bg-white/10 text-blue-200 text-xs font-bold uppercase tracking-wider mb-4">
-          ¿Por qué Copy Ar?
+          ¿Por qué CopyAr?
         </span>
         <h2 className="text-3xl sm:text-4xl font-extrabold font-display mb-10">
           26 años de experiencia acompañando a estudiantes de la zona
