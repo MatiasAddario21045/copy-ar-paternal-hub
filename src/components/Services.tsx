@@ -2,7 +2,7 @@ import { Printer, BookOpen, Paperclip, ShoppingCart, Coffee, Store } from "lucid
 
 const services = [
   { icon: Printer, title: "Fotocopias B/N", desc: "Impresión rápida en blanco y negro, ideal para apuntes y parciales." },
-  { icon: BookOpen, title: "Apuntes CVC y Económicas", desc: "Materias completas ya compiladas y listas para llevar." },
+  { icon: BookOpen, title: "Apuntes CBC y Económicas", desc: "Materias completas ya compiladas y listas para llevar." },
   { icon: Paperclip, title: "Anillado", desc: "Anillado profesional para tus trabajos y apuntes." },
   { icon: ShoppingCart, title: "Artículos de Librería", desc: "Lapiceras, resaltadores, carpetas y más para la facu." },
   { icon: Store, title: "Kiosco", desc: "Golosinas, bebidas, snacks y todo lo que necesitás al paso." },
