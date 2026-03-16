@@ -6,10 +6,10 @@ const Footer = () => (
       <div>
         <div className="flex items-center gap-2 mb-4">
           <Printer size={20} className="text-blue-300/50" />
-          <span className="font-bold font-display text-primary-foreground/60">CopyAr Paternal</span>
+          <span className="font-bold font-display text-primary-foreground/60">CopyAr Agronomia</span>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          Centro de copiado, kiosco, cafetería y apuntes para estudiantes universitarios en Paternal, Buenos Aires.
+          Centro de copiado, kiosco, cafetería y apuntes para estudiantes universitarios en Agronomia, Buenos Aires.
         </p>
         <a
           href="mailto:copyar2018@gmail.com"
@@ -38,7 +38,7 @@ const Footer = () => (
           <li>Lunes a Viernes: 7:00 – 21:00hs</li>
           <li>Sábados: 9:00 – 13:00hs</li>
           <li>Domingos y Feriados: Cerrado</li>
-          <li className="pt-2">Av. San Martín 4482, Paternal</li>
+          <li className="pt-2">Av. San Martín 4482, Agronomia</li>
           <li>
             <a href="tel:+5491163988775" className="hover:text-primary-foreground transition-colors">
               +54 11 6398-8775
@@ -49,7 +49,7 @@ const Footer = () => (
     </div>
 
     <div className="container mx-auto border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
-      <span>© 2025 CopyAr · Paternal, Buenos Aires</span>
+      <span>© 2025 CopyAr · Agronomia, Buenos Aires</span>
       <span>Fotocopias · Apuntes · Kiosco · Cafetería</span>
     </div>
   </footer>
