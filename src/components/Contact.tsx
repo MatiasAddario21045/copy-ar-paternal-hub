@@ -101,7 +101,7 @@ const Contact = () => {
                   <option value="">Seleccioná</option>
                   <option>Fotocopias / Impresiones</option>
                   <option>Apuntes de materia</option>
-                  <option>Encuadernado</option>
+                  <option>Anillado</option>
                   <option>Otro</option>
                 </select>
               </div>

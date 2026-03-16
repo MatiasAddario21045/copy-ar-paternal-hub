@@ -12,13 +12,13 @@ const Hero = () => (
     <div className="container mx-auto grid lg:grid-cols-12 gap-12 items-center">
       <div className="lg:col-span-7">
         <span className="inline-block px-3 py-1 rounded-full bg-highlight-blue text-uni-blue text-xs font-bold uppercase tracking-wider mb-4">
-          📍 Paternal · A pasos de la facu
+          📍 Paternal · Enfrente de la facu
         </span>
 
         <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold font-display text-text-primary leading-[1.1] mb-6 text-balance">
-          Tu centro de{" "}
+          Tu{" "}
           <span className="relative inline-block">
-            copiado
+            fotocopiadora
             <svg
               className="absolute -bottom-2 left-0 w-full"
               viewBox="0 0 100 10"
@@ -32,20 +32,20 @@ const Hero = () => (
               />
             </svg>
           </span>{" "}
-          cerca de la facu
+          enfrente de la facu
         </h1>
 
         <p className="text-lg sm:text-xl text-text-secondary mb-10 max-w-xl leading-relaxed">
-          Fotocopias, apuntes listos, impresiones y más. Rápido, económico y
-          siempre cerca de Av. San Martín.
+          Fotocopias, apuntes CVC y económicas, anillado, cafetería, kiosco y más.
+          Rápido, económico y siempre cerca de Av. San Martín.
         </p>
 
         <div className="flex flex-wrap gap-4 mb-12">
           <a
-            href="#precios"
+            href="#servicios"
             className="px-8 py-4 rounded-md bg-uni-blue text-primary-foreground font-semibold text-lg hover:bg-hover-blue transition-colors duration-200 active:scale-95"
           >
-            Ver precios
+            Ver servicios
           </a>
           <a
             href="#ubicacion"
@@ -57,8 +57,8 @@ const Hero = () => (
 
         <div className="grid grid-cols-3 gap-6 border-t border-border pt-8">
           {[
-            { icon: Copy, label: "Desde $50", sub: "Copia B/N" },
-            { icon: Clock, label: "Lun–Vie", sub: "8 a 20hs" },
+            { icon: Copy, label: "Fotocopias", sub: "B/N y color" },
+            { icon: Clock, label: "Lun–Vie", sub: "7 a 21hs" },
             { icon: Users, label: "+1000", sub: "Estudiantes" },
           ].map((stat, i) => (
             <div key={i} className="flex items-start gap-3">
@@ -99,7 +99,7 @@ const Hero = () => (
               Atendemos ahora
             </div>
             <div className="text-xs text-text-secondary">
-              Lun–Vie 8:00 – 20:00hs
+              Lun–Vie 7:00 – 21:00hs
             </div>
           </div>
         </motion.div>

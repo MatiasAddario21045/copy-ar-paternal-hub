@@ -5,27 +5,31 @@ const categories = [
     title: "Fotocopias",
     featured: true,
     items: [
-      { name: "B/N Simple Faz", price: "$50", unit: "hoja" },
-      { name: "B/N Doble Faz", price: "$80", unit: "hoja" },
+      { name: "B/N Simple Faz" },
+      { name: "B/N Doble Faz" },
+      { name: "A4" },
+      { name: "Oficio" },
     ],
   },
   {
     title: "Apuntes y Trabajos",
     featured: false,
     items: [
-      { name: "Anillado (hasta 100h)", price: "$1.500", unit: "trabajo" },
-      { name: "Espiral reforzado", price: "$2.000", unit: "trabajo" },
-      { name: "Tapa dura", price: "$3.500", unit: "trabajo" },
+      { name: "Apuntes CVC y Económicas" },
+      { name: "Anillado" },
     ],
   },
   {
     title: "Kiosco y Empanadas",
     featured: false,
     items: [
-      { name: "Empanada de JyQ", price: "$800", unit: "unidad" },
-      { name: "Empanada de Pollo", price: "$800", unit: "unidad" },
-      { name: "Empanada de Carne", price: "$800", unit: "unidad" },
-      { name: "Combo Parcial (50 copias + anillado)", price: "$4.000", unit: "combo" },
+      { name: "Empanada de JyQ" },
+      { name: "Empanada de Pollo" },
+      { name: "Empanada de Carne" },
+      { name: "Empanada de Queso y cebolla" },
+      { name: "Empanada de Calabaza y queso" },
+      { name: "Empanada de Roquefort y jamón" },
+      { name: "Cafetería (cortado, capuchino, café, café con leche)" },
     ],
   },
 ];
@@ -34,10 +38,10 @@ const Pricing = () => (
   <section id="precios" className="py-24 bg-surface">
     <div className="container mx-auto text-center mb-16">
       <span className="inline-block px-3 py-1 rounded-full bg-highlight-blue text-uni-blue text-xs font-bold uppercase tracking-wider mb-4">
-        Precios
+        Productos y Servicios
       </span>
       <h2 className="text-3xl sm:text-4xl font-extrabold font-display text-text-primary mb-4">
-        Precios claros, sin sorpresas
+        Consultá precios por WhatsApp
       </h2>
       <p className="text-text-secondary">Actualizados para el bolsillo estudiantil.</p>
     </div>
@@ -59,27 +63,17 @@ const Pricing = () => (
           >
             {cat.title}
           </h3>
-          <div className="space-y-4">
+          <div className="space-y-3">
             {cat.items.map((item, idx) => (
               <div
                 key={idx}
-                className={`flex justify-between items-center pb-2 border-b ${
+                className={`py-2 border-b ${
                   cat.featured ? "border-white/15" : "border-border"
                 }`}
               >
                 <span className={cat.featured ? "text-blue-100" : "text-text-secondary"}>
                   {item.name}
                 </span>
-                <div className="text-right shrink-0 ml-4">
-                  <span className="font-bold tabular-nums">{item.price}</span>
-                  <span
-                    className={`text-[10px] ml-1 uppercase ${
-                      cat.featured ? "text-blue-200" : "text-text-secondary"
-                    }`}
-                  >
-                    / {item.unit}
-                  </span>
-                </div>
               </div>
             ))}
           </div>
@@ -93,7 +87,7 @@ const Pricing = () => (
                 : "bg-uni-blue text-primary-foreground hover:bg-hover-blue"
             }`}
           >
-            <MessageCircle size={16} /> Consultar
+            <MessageCircle size={16} /> Consultar precio
           </a>
         </div>
       ))}

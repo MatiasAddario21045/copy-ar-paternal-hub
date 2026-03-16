@@ -7,7 +7,7 @@ const Location = () => (
         Dónde estamos
       </span>
       <h2 className="text-3xl sm:text-4xl font-extrabold font-display text-text-primary mb-4">
-        Encontranos en el corazón de Paternal
+        Encontranos en el corazón de Agronomía
       </h2>
     </div>
 
@@ -21,7 +21,7 @@ const Location = () => (
               text: "+54 11 6398-8775",
               href: "tel:+5491163988775",
             },
-            { icon: Clock, text: "Lunes a Viernes · 8:00 – 20:00hs" },
+            { icon: Clock, text: "Lunes a Viernes · 7:00 – 21:00hs | Sábados · 9:00 – 13:00hs" },
           ].map((item, i) => (
             <div key={i} className="flex items-center gap-4">
               <div className="w-11 h-11 shrink-0 rounded-md bg-highlight-blue flex items-center justify-center">
@@ -82,8 +82,8 @@ const Location = () => (
           </h3>
           <div className="space-y-2 text-sm">
             {[
-              { day: "Lunes a Viernes", time: "8:00 – 20:00hs", open: true },
-              { day: "Sábados", time: "8:00 – 13:00hs", open: true },
+              { day: "Lunes a Viernes", time: "7:00 – 21:00hs", open: true },
+              { day: "Sábados", time: "9:00 – 13:00hs", open: true },
               { day: "Domingos y Feriados", time: "Cerrado", open: false },
             ].map((row, i) => (
               <div key={i} className="flex justify-between items-center py-2 border-b border-border last:border-0">
