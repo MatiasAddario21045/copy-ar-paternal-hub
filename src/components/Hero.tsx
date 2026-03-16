@@ -17,7 +17,7 @@ const Hero = () => (
 
         <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold font-display text-text-primary leading-[1.1] mb-6 text-balance">
           <span className="relative inline-block">
-            fotocopiadora frente a la facu
+            FOTOCOPIADORA
             <svg
               className="absolute -bottom-2 left-0 w-full"
               viewBox="0 0 100 10"
@@ -29,8 +29,10 @@ const Hero = () => (
                 strokeWidth="4"
                 fill="none"
               />
+              
             </svg>
           </span>{" "}
+          FRENTE A LA FACU
         
         </h1>
 
