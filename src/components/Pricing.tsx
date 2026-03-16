@@ -7,8 +7,6 @@ const categories = [
     items: [
       { name: "B/N Simple Faz", price: "$50", unit: "hoja" },
       { name: "B/N Doble Faz", price: "$80", unit: "hoja" },
-      { name: "Color Simple Faz", price: "$200", unit: "hoja" },
-      { name: "Color Doble Faz", price: "$350", unit: "hoja" },
     ],
   },
   {
@@ -18,15 +16,16 @@ const categories = [
       { name: "Anillado (hasta 100h)", price: "$1.500", unit: "trabajo" },
       { name: "Espiral reforzado", price: "$2.000", unit: "trabajo" },
       { name: "Tapa dura", price: "$3.500", unit: "trabajo" },
-      { name: "Plastificado A4", price: "$500", unit: "unidad" },
     ],
   },
   {
-    title: "Combos Estudiante",
+    title: "Kiosco y Empanadas",
     featured: false,
     items: [
+      { name: "Empanada de JyQ", price: "$800", unit: "unidad" },
+      { name: "Empanada de Pollo", price: "$800", unit: "unidad" },
+      { name: "Empanada de Carne", price: "$800", unit: "unidad" },
       { name: "Combo Parcial (50 copias + anillado)", price: "$4.000", unit: "combo" },
-      { name: "Combo Materia Completa", price: "$7.500", unit: "combo" },
     ],
   },
 ];

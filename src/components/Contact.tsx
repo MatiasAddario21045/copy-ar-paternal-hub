@@ -31,7 +31,7 @@ const Contact = () => {
             {[
               { icon: MapPin, text: "Av. San Martín 4482, Paternal, CABA" },
               { icon: Phone, text: "+54 11 6398-8775", href: "tel:+5491163988775" },
-              { icon: Clock, text: "Lunes a Viernes · 9:00 – 20:00hs" },
+              { icon: Clock, text: "Lunes a Viernes · 8:00 – 20:00hs" },
               { icon: Facebook, text: "Copyar.apuntes.paternal", href: "https://facebook.com/Copyar.apuntes.paternal" },
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-4 group">

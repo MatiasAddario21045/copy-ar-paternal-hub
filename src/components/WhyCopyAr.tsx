@@ -4,7 +4,7 @@ const features = [
   { icon: Zap, title: "Entrega express", desc: "Tus copias listas en minutos." },
   { icon: DollarSign, title: "Precios económicos", desc: "Pensados para el bolsillo estudiantil." },
   { icon: MapPin, title: "Ubicación estratégica", desc: "A metros de la facultad sobre Av. San Martín." },
-  { icon: Clock, title: "Horario conveniente", desc: "Lunes a viernes de 9 a 20hs." },
+  { icon: Clock, title: "Horario conveniente", desc: "Lunes a viernes de 8 a 20hs." },
 ];
 
 const WhyCopyAr = () => (
