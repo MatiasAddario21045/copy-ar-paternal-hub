@@ -4,16 +4,16 @@ const testimonials = [
   {
     stars: 5,
     text: "Siempre que tengo parcial vengo acá. Rapidísimos y los precios son los mejores de la zona.",
-    name: "Lucía M.",
-    career: "Medicina, UBA",
-    initials: "LM",
+    name: "Sofia B.",
+    career: "Odontologia, UBA",
+    initials: "SB",
   },
   {
     stars: 5,
     text: "Me hicieron el trabajo final encuadernado en 10 minutos. Muy buena atención y calidad.",
-    name: "Tomás R.",
+    name: "Matias A.",
     career: "Ingeniería, UTN",
-    initials: "TR",
+    initials: "MA",
   },
   {
     stars: 4,
