@@ -16,7 +16,6 @@ const Hero = () => (
         </span>
 
         <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold font-display text-text-primary leading-[1.1] mb-6 text-balance">
-          Tu{" "}
           <span className="relative inline-block">
             fotocopiadora
             <svg
@@ -36,7 +35,7 @@ const Hero = () => (
         </h1>
 
         <p className="text-lg sm:text-xl text-text-secondary mb-10 max-w-xl leading-relaxed">
-          Fotocopias, apuntes CVC y económicas, anillado, cafetería, kiosco y más.
+          Fotocopias, apuntes CBC y económicas, anillado, cafetería, kiosco y más.
           Rápido, económico y siempre cerca de Av. San Martín.
         </p>
 
