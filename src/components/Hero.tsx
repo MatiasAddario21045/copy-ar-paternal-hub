@@ -58,7 +58,7 @@ const Hero = () => (
 
         <div className="grid grid-cols-3 gap-6 border-t border-border pt-8">
           {[
-            { icon: Copy, label: "Fotocopias", sub: "B/N y color" },
+            { icon: Copy, label: "Fotocopias", sub: "B/N" },
             { icon: Clock, label: "Lun–Vie", sub: "7 a 21hs" },
             { icon: Users, label: "+1000", sub: "Estudiantes" },
           ].map((stat, i) => (
