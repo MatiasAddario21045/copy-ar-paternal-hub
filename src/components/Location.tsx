@@ -15,7 +15,7 @@ const Location = () => (
       <div>
         <div className="space-y-5 mb-8">
           {[
-            { icon: MapPin, text: "Av. San Martín 4482, C1417DSR, Paternal, CABA" },
+            { icon: MapPin, text: "Av. San Martín 4482, C1417DSR, Agronomia, CABA" },
             {
               icon: Phone,
               text: "+54 11 6398-8775",
