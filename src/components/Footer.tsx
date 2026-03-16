@@ -6,7 +6,7 @@ const Footer = () => (
       <div>
         <div className="flex items-center gap-2 mb-4">
           <Printer size={20} className="text-blue-300/50" />
-          <span className="font-bold font-display text-primary-foreground/60">Copy Ar Paternal</span>
+          <span className="font-bold font-display text-primary-foreground/60">CopyAr Paternal</span>
         </div>
         <p className="text-sm leading-relaxed mb-4">
           Centro de copiado, kiosco, cafetería y apuntes para estudiantes universitarios en Paternal, Buenos Aires.
@@ -49,7 +49,7 @@ const Footer = () => (
     </div>
 
     <div className="container mx-auto border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
-      <span>© 2025 Copy Ar · Paternal, Buenos Aires</span>
+      <span>© 2025 CopyAr · Paternal, Buenos Aires</span>
       <span>Fotocopias · Apuntes · Kiosco · Cafetería</span>
     </div>
   </footer>
