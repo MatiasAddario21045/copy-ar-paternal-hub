@@ -49,7 +49,7 @@ const Location = () => (
 
         <div className="rounded-2xl overflow-hidden shadow-card">
           <iframe
-            title="Ubicación de Copy Ar en Google Maps"
+            title="Ubicación de CopyAr en Google Maps"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.0!2d-58.47!3d-34.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQXYuIFNhbiBNYXJ0w61uIDQ0ODIsIEJ1ZW5vcyBBaXJlcw!5e0!3m2!1ses!2sar!4v1700000000000"
             width="100%"
             height="280"
