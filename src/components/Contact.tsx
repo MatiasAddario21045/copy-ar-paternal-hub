@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { MapPin, Phone, Clock, Facebook, MessageCircle } from "lucide-react";
+import { MapPin, Phone, Clock, Mail, MessageCircle } from "lucide-react";
 
 const Contact = () => {
   const [form, setForm] = useState({ nombre: "", telefono: "", facultad: "", servicio: "", mensaje: "" });
