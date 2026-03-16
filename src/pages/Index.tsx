@@ -12,12 +12,12 @@ import { useEffect } from "react";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "Copy Ar",
-  description: "Centro de copiado, kiosco y apuntes para estudiantes universitarios en Paternal, Buenos Aires. Fotocopias, encuadernado, artículos de librería y empanadas.",
+  name: "CopyAr",
+  description: "Centro de copiado, kiosco y apuntes para estudiantes universitarios en Agronomia, Buenos Aires. Fotocopias, encuadernado, artículos de librería y empanadas.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Av. San Martín 4482",
-    addressLocality: "Paternal",
+    addressLocality: "Agronomia",
     addressRegion: "CABA",
     postalCode: "C1417DSR",
     addressCountry: "AR",
@@ -29,7 +29,7 @@ const jsonLd = {
 
 const Index = () => {
   useEffect(() => {
-    document.title = "Copy Ar – Fotocopias y Apuntes en Paternal, Buenos Aires";
+    document.title = "Copy Ar – Fotocopias y Apuntes en Agronomia, Buenos Aires";
 
     let meta = document.querySelector('meta[name="description"]');
     if (!meta) {
@@ -37,7 +37,7 @@ const Index = () => {
       meta.setAttribute("name", "description");
       document.head.appendChild(meta);
     }
-    meta.setAttribute("content", "Centro de copiado y apuntes en Paternal, CABA. Fotocopias, impresiones color, encuadernado y apuntes listos para estudiantes de UBA, UTN y más. Precios económicos cerca de Av. San Martín.");
+    meta.setAttribute("content", "Centro de copiado y apuntes en Agronomia, CABA. Fotocopias, impresiones color, encuadernado y apuntes listos para estudiantes de UBA, UTN y más. Precios económicos cerca de Av. San Martín.");
 
     let script = document.getElementById("jsonld-local");
     if (!script) {
