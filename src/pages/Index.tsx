@@ -13,7 +13,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "Copy Ar",
-  description: "Centro de copiado y apuntes para estudiantes universitarios en Paternal, Buenos Aires. Fotocopias, impresiones, encuadernado y artículos de librería.",
+  description: "Centro de copiado, kiosco y apuntes para estudiantes universitarios en Paternal, Buenos Aires. Fotocopias, encuadernado, artículos de librería y empanadas.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Av. San Martín 4482",

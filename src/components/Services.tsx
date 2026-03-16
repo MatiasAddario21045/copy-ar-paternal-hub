@@ -1,12 +1,12 @@
-import { Printer, Palette, BookOpen, Paperclip, Layers, ShoppingCart } from "lucide-react";
+import { Printer, BookOpen, Paperclip, ShoppingCart, Coffee, Store } from "lucide-react";
 
 const services = [
   { icon: Printer, title: "Fotocopias B/N", desc: "Impresión rápida en blanco y negro, ideal para apuntes y parciales." },
-  { icon: Palette, title: "Impresión Color", desc: "Para trabajos prácticos, láminas y presentaciones con calidad." },
   { icon: BookOpen, title: "Apuntes Listos", desc: "Materias completas ya compiladas y listas para llevar." },
   { icon: Paperclip, title: "Encuadernado", desc: "Anillado, espiral y tapa dura para tus trabajos finales." },
-  { icon: Layers, title: "Plastificado", desc: "Protegé tus documentos importantes con plastificado A4." },
   { icon: ShoppingCart, title: "Artículos de Librería", desc: "Lapiceras, resaltadores, carpetas y más para la facu." },
+  { icon: Store, title: "Kiosco", desc: "Golosinas, bebidas, snacks y todo lo que necesitás al paso." },
+  { icon: Coffee, title: "Empanadas", desc: "Empanadas de JyQ, pollo y carne. Ideales para comer entre clases." },
 ];
 
 const Services = () => (

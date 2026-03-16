@@ -99,7 +99,7 @@ const Hero = () => (
               Atendemos ahora
             </div>
             <div className="text-xs text-text-secondary">
-              Lun–Vie 9:00 – 20:00hs
+              Lun–Vie 8:00 – 20:00hs
             </div>
           </div>
         </motion.div>

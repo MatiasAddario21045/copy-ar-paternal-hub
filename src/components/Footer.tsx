@@ -37,8 +37,8 @@ const Footer = () => (
       <div>
         <h4 className="text-sm font-bold text-primary-foreground/80 uppercase tracking-wider mb-4">Horarios y Contacto</h4>
         <ul className="space-y-2 text-sm">
-          <li>Lunes a Viernes: 9:00 – 20:00hs</li>
-          <li>Sábados: 9:00 – 13:00hs</li>
+          <li>Lunes a Viernes: 8:00 – 20:00hs</li>
+          <li>Sábados: 8:00 – 13:00hs</li>
           <li>Domingos y Feriados: Cerrado</li>
           <li className="pt-2">Av. San Martín 4482, Paternal</li>
           <li>
