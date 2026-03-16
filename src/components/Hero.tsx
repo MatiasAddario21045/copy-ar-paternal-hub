@@ -78,9 +78,9 @@ const Hero = () => (
       <div className="lg:col-span-5 relative">
         <div className="relative rounded-2xl overflow-hidden shadow-elevated">
           <img
-            src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&q=80&w=800"
-            alt="Centro de copiado Copy Ar con apuntes y libros universitarios"
-            className="w-full h-[400px] lg:h-[500px] object-cover"
+            src="/kioscoimagen.jpeg"
+      alt="Kiosco y fotocopiadora frente a Agronomía"
+      className="w-full h-[400px] lg:h-[500px] object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
         </div>
