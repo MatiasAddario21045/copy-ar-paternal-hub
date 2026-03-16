@@ -10,7 +10,7 @@ const Contact = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const msg = `Hola Copy Ar! Soy ${form.nombre} de ${form.facultad}. Necesito: ${form.servicio}. ${form.mensaje}`;
+    const msg = `Hola CopyAr! Soy ${form.nombre} de ${form.facultad}. Necesito: ${form.servicio}. ${form.mensaje}`;
     window.open(`https://wa.me/5491163988775?text=${encodeURIComponent(msg)}`, "_blank");
   };
 
