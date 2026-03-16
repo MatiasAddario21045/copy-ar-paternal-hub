@@ -60,7 +60,7 @@ const Contact = () => {
 
           <div className="mt-10 p-6 bg-white/5 rounded-2xl border border-white/10">
             <p className="text-blue-200 text-sm mb-4 italic">
-              "El mejor lugar de Paternal para sacar apuntes. Siempre me salvan antes de los parciales."
+              "El mejor lugar de Agronomia para sacar apuntes. Siempre me salvan antes de los parciales."
             </p>
             <div className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-full bg-action-blue flex items-center justify-center text-xs font-bold">
