@@ -29,7 +29,7 @@ const Contact = () => {
 
           <div className="space-y-5 mb-10">
             {[
-              { icon: MapPin, text: "Av. San Martín 4482, Paternal, CABA" },
+              { icon: MapPin, text: "Av. San Martín 4482, Agronomia, CABA" },
               { icon: Phone, text: "+54 11 6398-8775", href: "tel:+5491163988775" },
               { icon: Clock, text: "Lun a Vie · 7:00 – 21:00hs | Sáb · 9:00 – 13:00hs" },
               { icon: Mail, text: "copyar2018@gmail.com", href: "mailto:copyar2018@gmail.com" },
