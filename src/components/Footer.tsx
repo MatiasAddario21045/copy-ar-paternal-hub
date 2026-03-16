@@ -1,4 +1,4 @@
-import { Printer, Facebook } from "lucide-react";
+import { Printer, Mail } from "lucide-react";
 
 const Footer = () => (
   <footer className="bg-darker-bg py-16 text-blue-200/70 border-t border-white/5">
