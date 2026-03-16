@@ -1,4 +1,4 @@
-import { Printer, Facebook } from "lucide-react";
+import { Printer, Mail } from "lucide-react";
 
 const Footer = () => (
   <footer className="bg-darker-bg py-16 text-blue-200/70 border-t border-white/5">
@@ -12,12 +12,10 @@ const Footer = () => (
           Centro de copiado y apuntes para estudiantes universitarios en Paternal, Buenos Aires.
         </p>
         <a
-          href="https://facebook.com/Copyar.apuntes.paternal"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="mailto:copyar2018@gmail.com"
           className="inline-flex items-center gap-2 text-sm hover:text-primary-foreground transition-colors"
         >
-          <Facebook size={16} /> Facebook
+          <Mail size={16} /> copyar2018@gmail.com
         </a>
       </div>
 
