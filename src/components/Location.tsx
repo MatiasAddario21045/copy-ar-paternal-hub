@@ -21,7 +21,7 @@ const Location = () => (
               text: "+54 11 6398-8775",
               href: "tel:+5491163988775",
             },
-            { icon: Clock, text: "Lunes a Viernes · 7:00 – 21:00hs | Sábados · 9:00 – 13:00hs" },
+            { icon: Clock, text: "Lunes a Viernes · 8:00 – 20:00hs" },
           ].map((item, i) => (
             <div key={i} className="flex items-center gap-4">
               <div className="w-11 h-11 shrink-0 rounded-md bg-highlight-blue flex items-center justify-center">
