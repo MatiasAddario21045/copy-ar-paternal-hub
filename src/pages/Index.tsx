@@ -23,7 +23,7 @@ const jsonLd = {
     addressCountry: "AR",
   },
   telephone: "+5491163988775",
-  openingHours: ["Mo-Fr 07:00-21:00", "Sa 09:00-13:00"],
+  openingHours: ["Mo-Fr 08:00-20:00"],
   url: "https://copyar.com.ar",
 };
 
