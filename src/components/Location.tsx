@@ -82,9 +82,8 @@ const Location = () => (
           </h3>
           <div className="space-y-2 text-sm">
             {[
-              { day: "Lunes a Viernes", time: "7:00 – 21:00hs", open: true },
-              { day: "Sábados", time: "9:00 – 13:00hs", open: true },
-              { day: "Domingos y Feriados", time: "Cerrado", open: false },
+              { day: "Lunes a Viernes", time: "8:00 – 20:00hs", open: true },
+              { day: "Sabados, Domingos y Feriados", time: "Cerrado", open: false },
             ].map((row, i) => (
               <div key={i} className="flex justify-between items-center py-2 border-b border-border last:border-0">
                 <span className="text-text-primary font-medium">{row.day}</span>
