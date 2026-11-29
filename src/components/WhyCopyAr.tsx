@@ -4,7 +4,7 @@ const features = [
   { icon: Award, title: "26 años de experiencia", desc: "Más de dos décadas acompañando a estudiantes universitarios." },
   { icon: Package, title: "Trabajos por encargo", desc: "Hacemos tus copias y anillados a pedido, como los necesités." },
   { icon: MapPin, title: "Ubicación estratégica", desc: "Enfrente de la facultad sobre Av. San Martín." },
-  { icon: Clock, title: "Horario extendido", desc: "Lunes a viernes de 7 a 21hs, sábados de 9 a 13hs." },
+  { icon: Clock, title: "Horario extendido", desc: "Lunes a viernes de 8 a 20hs." },
 ];
 
 const WhyCopyAr = () => (
